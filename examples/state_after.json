@@ -1,0 +1,39 @@
+{
+  "agent": "FRANK",
+  "version": 47,
+  "last_updated": "2026-03-31T09:10:00Z",
+  "status": "waiting",
+  "active_items": [],
+  "pending_items": [
+    {
+      "task_id": "FRANK_TASK_20260331_001",
+      "title": "Weekly creator scout \u2014 2026-W14",
+      "stage": "awaiting_approval",
+      "owner": "Talent Manager",
+      "priority": "normal",
+      "created_at": "2026-03-31T09:00:00Z",
+      "updated_at": "2026-03-31T09:10:00Z"
+    }
+  ],
+  "blocked_items": [],
+  "waiting_on": [
+    {
+      "entity": "Talent Manager",
+      "reason": "Awaiting creator shortlist approval \u2014 FRANK_TASK_20260331_001",
+      "since": "2026-03-31T09:10:00Z"
+    }
+  ],
+  "queue": [],
+  "recent_outputs": [
+    {
+      "task_id": "FRANK_TASK_20260331_001",
+      "summary": "Creator shortlist delivered \u2014 2 YouTube, 2 Instagram \u2014 awaiting Talent Manager approval",
+      "timestamp": "2026-03-31T09:10:00Z"
+    },
+    {
+      "task_id": "FRANK_TASK_20260324_001",
+      "summary": "Creator shortlist delivered \u2014 3 YouTube, 2 Instagram \u2014 approved by Talent Manager",
+      "timestamp": "2026-03-24T10:30:00Z"
+    }
+  ]
+}

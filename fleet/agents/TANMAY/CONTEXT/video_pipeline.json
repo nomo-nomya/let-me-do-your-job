@@ -1,0 +1,16 @@
+{
+  "context_name": "video_pipeline",
+  "version": "0.0.0",
+  "generated_at": "2026-03-31T00:00:00Z",
+  "source": "TANMAY",
+  "staleness_seconds": 86400,
+  "data": {
+    "active_videos": [],
+    "eqs_floors": {
+      "finance": null,
+      "ai": null,
+      "biohacking": null
+    },
+    "last_scan_date": null
+  }
+}

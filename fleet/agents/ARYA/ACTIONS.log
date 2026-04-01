@@ -1,0 +1,7 @@
+# ACTIONS.log — ARYA
+# Format: JSONL (one JSON object per line)
+# Schema: /schemas/actions_log_entry.schema.json
+# Note: entries below are bootstrap examples. Live entries append below.
+
+# PHASE 2 — GATED. No operational entries until unlocked.
+{"timestamp": "2026-03-31T00:00:00Z", "agent": "ARYA", "task_id": "ARYA_TASK_BOOTSTRAP_001", "correlation_id": "CORR_BOOTSTRAP_arya", "action_type": "phase2_gate_status", "input_summary": "ARYA Phase 2 gate check at system initialisation.", "decision": "Gate not cleared. 14-day stable core condition not yet met. ARYA remains inactive.", "output_summary": "ARYA status: GATED. No operational cycles initiated.", "confidence": 1.0, "self_eval_score": 1.0, "self_eval_passed": true, "adversarial_check_passed": true, "contract_validated": false, "state_version_before": 1, "state_version_after": 1, "rewrites": 0, "tokens_used": 0, "tool_failures": [], "degraded_mode": false, "escalated_to": null, "error": null}

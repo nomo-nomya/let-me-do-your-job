@@ -1,0 +1,12 @@
+{
+  "context_name": "content_pipeline",
+  "version": "0.0.0",
+  "generated_at": "2026-03-31T00:00:00Z",
+  "source": "JERRY",
+  "staleness_seconds": 604800,
+  "data": {
+    "current_week": null,
+    "pending_batch": null,
+    "last_approved_batch": null
+  }
+}

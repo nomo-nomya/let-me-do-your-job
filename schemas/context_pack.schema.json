@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "context_pack",
+  "type": "object",
+  "required": [
+    "context_name",
+    "version",
+    "generated_at",
+    "source",
+    "staleness_seconds",
+    "data"
+  ],
+  "properties": {
+    "context_name": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source": {
+      "type": "string"
+    },
+    "staleness_seconds": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "data": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false
+}

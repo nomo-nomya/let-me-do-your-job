@@ -1,0 +1,10 @@
+{
+  "context_name": "pending_items",
+  "version": "0.0.0",
+  "generated_at": "2026-03-31T00:00:00Z",
+  "source": "ARI",
+  "staleness_seconds": 900,
+  "data": {
+    "items": []
+  }
+}

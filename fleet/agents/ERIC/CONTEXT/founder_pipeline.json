@@ -1,0 +1,11 @@
+{
+  "context_name": "founder_pipeline",
+  "version": "0.0.0",
+  "generated_at": "2026-03-31T00:00:00Z",
+  "source": "ERIC",
+  "staleness_seconds": 86400,
+  "data": {
+    "active_founders": [],
+    "last_scan_date": null
+  }
+}

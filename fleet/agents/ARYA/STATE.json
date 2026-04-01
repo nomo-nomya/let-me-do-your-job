@@ -1,0 +1,12 @@
+{
+  "agent": "ARYA",
+  "version": 1,
+  "last_updated": "2026-03-31T00:00:00Z",
+  "status": "idle",
+  "active_items": [],
+  "pending_items": [],
+  "blocked_items": [],
+  "waiting_on": [],
+  "queue": [],
+  "recent_outputs": []
+}

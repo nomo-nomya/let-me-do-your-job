@@ -1,0 +1,20 @@
+# FEEDBACK — ERIC
+
+## Format
+Each entry follows the standard template. Append only. Never delete.
+
+## Entry Template
+- Date:
+- Source: [CEO / ARI]
+- Related Task:
+- What was wrong:
+- Why it was wrong:
+- Correct behavior going forward:
+- Severity: [low / medium / high]
+- Applies to: [domain-specific field]
+- Example bad output:
+- Example corrected output:
+
+---
+
+_(No entries yet. Append feedback here as received.)_

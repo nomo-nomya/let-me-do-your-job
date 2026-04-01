@@ -1,0 +1,12 @@
+{
+  "context_name": "routing_state",
+  "version": "0.0.0",
+  "generated_at": "2026-03-31T00:00:00Z",
+  "source": "ARI",
+  "staleness_seconds": 900,
+  "data": {
+    "pending_approvals": [],
+    "active_escalations": [],
+    "agent_statuses": {}
+  }
+}

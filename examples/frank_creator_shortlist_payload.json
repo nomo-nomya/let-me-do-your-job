@@ -1,0 +1,87 @@
+{
+  "contract_version": "1.0.0",
+  "source_agent": "FRANK",
+  "target_agent": "ARI",
+  "payload_type": "creator_shortlist",
+  "timestamp": "2026-03-31T09:10:00Z",
+  "task_id": "FRANK_TASK_20260331_001",
+  "correlation_id": "CORR_20260331_a1b2c3d4",
+  "priority": "normal",
+  "requires_ack": true,
+  "payload": {
+    "scan_date": "2026-03-31",
+    "creators": [
+      {
+        "id": "fc_001",
+        "handle": "@example_finance_yt",
+        "platform": "youtube",
+        "follower_count": 142000,
+        "avg_views": 28500,
+        "score_reach": 44.2,
+        "score_engagement": 22.8,
+        "score_recency": 11.0,
+        "composite_score": 78.0,
+        "hard_gate_passed": true,
+        "hard_gate_failures": [],
+        "content_niche": "personal finance / index investing",
+        "profile_url": "https://youtube.com/@example_finance_yt",
+        "notes": "Consistent 2x/week cadence. Audience heavily 28-40 demographic. Recent video on emergency funds hit 41k views."
+      },
+      {
+        "id": "fc_002",
+        "handle": "@example_moneyreels",
+        "platform": "instagram",
+        "follower_count": 89000,
+        "avg_views": 22000,
+        "score_reach": 38.5,
+        "score_engagement": 24.1,
+        "score_recency": 10.5,
+        "composite_score": 73.1,
+        "hard_gate_passed": true,
+        "hard_gate_failures": [],
+        "content_niche": "investing basics / ETFs",
+        "profile_url": "https://instagram.com/example_moneyreels",
+        "notes": "High comment engagement ratio. 18% of comments are substantive questions \u2014 strong audience trust signal."
+      },
+      {
+        "id": "fc_003",
+        "handle": "@example_wealthbuilder",
+        "platform": "youtube",
+        "follower_count": 210000,
+        "avg_views": 31200,
+        "score_reach": 48.1,
+        "score_engagement": 21.4,
+        "score_recency": 12.0,
+        "composite_score": 81.5,
+        "hard_gate_passed": true,
+        "hard_gate_failures": [],
+        "content_niche": "wealth building / compound interest",
+        "profile_url": "https://youtube.com/@example_wealthbuilder",
+        "notes": "Strong recency \u2014 3 uploads in 14 days. Consistent 30k+ views per video. Audience skews 25-35."
+      },
+      {
+        "id": "fc_004",
+        "handle": "@example_dividendgrowth",
+        "platform": "instagram",
+        "follower_count": 74000,
+        "avg_views": 18900,
+        "score_reach": 33.2,
+        "score_engagement": 26.8,
+        "score_recency": 11.5,
+        "composite_score": 71.5,
+        "hard_gate_passed": true,
+        "hard_gate_failures": [],
+        "content_niche": "dividend investing",
+        "profile_url": "https://instagram.com/example_dividendgrowth",
+        "notes": "Highest engagement rate in this shortlist at 4.1%. Comment quality is strong \u2014 substantive questions, low emoji noise."
+      }
+    ],
+    "self_eval_score": 0.88,
+    "scan_notes": "Both platforms available. 14 candidates evaluated, 10 excluded by hard gates (recency: 6, follower ceiling: 4). 4 passed all gates and scored above composite threshold."
+  },
+  "meta": {
+    "confidence": 0.88,
+    "staleness_seconds": 0,
+    "schema_hash": "sha256:placeholder"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "actions_log_entry",
+  "description": "Single JSONL line in ACTIONS.log",
+  "type": "object",
+  "required": [
+    "timestamp",
+    "agent",
+    "task_id",
+    "correlation_id",
+    "action_type",
+    "input_summary",
+    "decision",
+    "output_summary",
+    "confidence",
+    "self_eval_score",
+    "self_eval_passed",
+    "adversarial_check_passed",
+    "contract_validated",
+    "state_version_before",
+    "state_version_after",
+    "rewrites",
+    "tokens_used",
+    "tool_failures",
+    "degraded_mode",
+    "escalated_to",
+    "error"
+  ],
+  "properties": {
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "agent": {
+      "type": "string"
+    },
+    "task_id": {
+      "type": "string"
+    },
+    "correlation_id": {
+      "type": "string"
+    },
+    "action_type": {
+      "type": "string"
+    },
+    "input_summary": {
+      "type": "string"
+    },
+    "decision": {
+      "type": "string"
+    },
+    "output_summary": {
+      "type": "string"
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "self_eval_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "self_eval_passed": {
+      "type": "boolean"
+    },
+    "adversarial_check_passed": {
+      "type": "boolean"
+    },
+    "contract_validated": {
+      "type": "boolean"
+    },
+    "state_version_before": {
+      "type": "integer"
+    },
+    "state_version_after": {
+      "type": "integer"
+    },
+    "rewrites": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "tokens_used": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "tool_failures": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "degraded_mode": {
+      "type": "boolean"
+    },
+    "escalated_to": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "error": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

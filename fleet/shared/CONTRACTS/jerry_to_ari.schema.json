@@ -1,0 +1,193 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "contract_version",
+    "source_agent",
+    "target_agent",
+    "payload_type",
+    "timestamp",
+    "task_id",
+    "correlation_id",
+    "payload"
+  ],
+  "properties": {
+    "contract_version": {
+      "type": "string"
+    },
+    "source_agent": {
+      "type": "string",
+      "enum": [
+        "JERRY"
+      ]
+    },
+    "target_agent": {
+      "type": "string",
+      "enum": [
+        "ARI"
+      ]
+    },
+    "payload_type": {
+      "type": "string",
+      "enum": [
+        "content_batch"
+      ]
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "task_id": {
+      "type": "string",
+      "pattern": "^[A-Z]+_TASK_\\d{8}_\\d{3}$"
+    },
+    "correlation_id": {
+      "type": "string"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "low",
+        "normal",
+        "high",
+        "critical"
+      ]
+    },
+    "requires_ack": {
+      "type": "boolean"
+    },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "staleness_seconds": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "schema_hash": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "payload": {
+      "type": "object",
+      "required": [
+        "week_label",
+        "tweets",
+        "hacks",
+        "learning_loop",
+        "self_eval_score"
+      ],
+      "properties": {
+        "week_label": {
+          "type": "string",
+          "description": "e.g. 2026-W14"
+        },
+        "tweets": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "text",
+              "topic",
+              "source_url"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string",
+                "maxLength": 280
+              },
+              "topic": {
+                "type": "string"
+              },
+              "source_url": {
+                "type": "string",
+                "format": "uri"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "hacks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "headline",
+              "body",
+              "category"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "headline": {
+                "type": "string",
+                "maxLength": 120
+              },
+              "body": {
+                "type": "string",
+                "maxLength": 500
+              },
+              "category": {
+                "type": "string",
+                "enum": [
+                  "productivity",
+                  "tools",
+                  "workflow",
+                  "mindset"
+                ]
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "learning_loop": {
+          "type": "object",
+          "required": [
+            "concept",
+            "why_it_matters",
+            "one_action"
+          ],
+          "properties": {
+            "concept": {
+              "type": "string"
+            },
+            "why_it_matters": {
+              "type": "string",
+              "maxLength": 300
+            },
+            "one_action": {
+              "type": "string",
+              "maxLength": 200
+            }
+          },
+          "additionalProperties": false
+        },
+        "self_eval_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "title": "jerry_to_ari_contract",
+  "additionalProperties": false
+}

@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "contract_version",
+    "source_agent",
+    "target_agent",
+    "payload_type",
+    "timestamp",
+    "task_id",
+    "correlation_id",
+    "payload"
+  ],
+  "properties": {
+    "contract_version": {
+      "type": "string"
+    },
+    "source_agent": {
+      "type": "string",
+      "enum": [
+        "FRANK"
+      ]
+    },
+    "target_agent": {
+      "type": "string",
+      "enum": [
+        "ARI"
+      ]
+    },
+    "payload_type": {
+      "type": "string",
+      "enum": [
+        "creator_shortlist"
+      ]
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "task_id": {
+      "type": "string",
+      "pattern": "^[A-Z]+_TASK_\\d{8}_\\d{3}$"
+    },
+    "correlation_id": {
+      "type": "string"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "low",
+        "normal",
+        "high",
+        "critical"
+      ]
+    },
+    "requires_ack": {
+      "type": "boolean"
+    },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "staleness_seconds": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "schema_hash": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "payload": {
+      "type": "object",
+      "required": [
+        "scan_date",
+        "creators",
+        "self_eval_score"
+      ],
+      "properties": {
+        "scan_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "creators": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "handle",
+              "platform",
+              "follower_count",
+              "avg_views",
+              "score_reach",
+              "score_engagement",
+              "score_recency",
+              "composite_score",
+              "hard_gate_passed",
+              "profile_url"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "handle": {
+                "type": "string"
+              },
+              "platform": {
+                "type": "string",
+                "enum": [
+                  "youtube",
+                  "instagram"
+                ]
+              },
+              "follower_count": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "avg_views": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "score_reach": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 59
+              },
+              "score_engagement": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 29
+              },
+              "score_recency": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 12
+              },
+              "composite_score": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "hard_gate_passed": {
+                "type": "boolean"
+              },
+              "hard_gate_failures": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "profile_url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "content_niche": {
+                "type": "string"
+              },
+              "notes": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "self_eval_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "scan_notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "title": "frank_to_ari_contract",
+  "additionalProperties": false
+}

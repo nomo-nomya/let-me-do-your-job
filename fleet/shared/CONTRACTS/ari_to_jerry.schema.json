@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "contract_version",
+    "source_agent",
+    "target_agent",
+    "payload_type",
+    "timestamp",
+    "task_id",
+    "correlation_id",
+    "payload"
+  ],
+  "properties": {
+    "contract_version": {
+      "type": "string"
+    },
+    "source_agent": {
+      "type": "string",
+      "enum": [
+        "ARI"
+      ]
+    },
+    "target_agent": {
+      "type": "string",
+      "enum": [
+        "JERRY"
+      ]
+    },
+    "payload_type": {
+      "type": "string",
+      "enum": [
+        "task_assignment"
+      ]
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "task_id": {
+      "type": "string",
+      "pattern": "^[A-Z]+_TASK_\\d{8}_\\d{3}$"
+    },
+    "correlation_id": {
+      "type": "string"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "low",
+        "normal",
+        "high",
+        "critical"
+      ]
+    },
+    "requires_ack": {
+      "type": "boolean"
+    },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "staleness_seconds": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "schema_hash": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "payload": {
+      "type": "object",
+      "required": [
+        "playbook",
+        "trigger_reason",
+        "priority"
+      ],
+      "properties": {
+        "playbook": {
+          "type": "string"
+        },
+        "trigger_reason": {
+          "type": "string"
+        },
+        "input_context": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "deadline": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "priority": {
+          "type": "string",
+          "enum": [
+            "low",
+            "normal",
+            "high",
+            "critical"
+          ]
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "title": "ari_to_jerry_contract",
+  "additionalProperties": false
+}
