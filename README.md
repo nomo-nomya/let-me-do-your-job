@@ -1,6 +1,6 @@
 <div align="center">
 
-# Ampli5 OS
+# Let Me Do Your Job
 
 **A production agent operating system.**\
 Single control plane. Explicit contracts. File-based state. Rollback and escalation by design.
@@ -27,7 +27,7 @@ This repo is the operating system built to solve those four problems — running
 
 Not a framework. Not a demo. A running system.
 
-Ampli5 OS runs two products:
+Let Me Do Your Job runs two products:
 
 - **Ampli5** — influencer distribution. Creator supply pipeline, brand deal BD, campaign execution.
 - **Founders Fuel** — founder community and media brand. Content engine, faceless channels, macro intelligence.
@@ -217,12 +217,12 @@ Eight contract schemas cover every agent-to-ARI and ARI-to-agent communication p
 ## Repo structure
 
 ```
-ampli5-os/
+let-me-do-your-job/
 ├── README.md
 ├── PHILOSOPHY.md             why the system is designed this way
 ├── CONTRIBUTING.md           how to fork, extend, and adapt
 ├── CHANGELOG.md              version history
-├── Ampli5_OS_Fleet.pdf       one-page visual fleet reference
+├── Let_Me_Do_Your_Job_Fleet.pdf  one-page visual fleet reference
 │
 ├── schemas/                  global JSON schemas
 │   ├── state.schema.json
